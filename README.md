@@ -12,8 +12,8 @@ This board is used to track the development and deployment of the BrewCommerce a
 The application is deployed locally. The database (`ecomdb`) is populated using a SQL script, and the PHP backend connects using credentials stored in a secure `.env` file. 
 
 ## To-Do List
-- [ ] Initialize LAMP stack on macOS
-- [ ] Create and populate MariaDB database
-- [ ] Configure Apache to read `.env` and route PHP
-- [ ] Push initial code to GitHub
-- [ ] Add e-commerce product UI
+Initialize LAMP stack on macOS
+Create and populate MariaDB database
+Configure Apache to read `.env` and route PHP
+Push initial code to GitHub
+Add e-commerce product UI
